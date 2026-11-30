@@ -205,7 +205,9 @@ namespace Cil
                     {
                         Culture        = name.CultureName,
                         PublicKeyToken = name.GetPublicKeyToken (),
+                        #pragma warning disable SYSLIB0037
                         HashAlgorithm  = (AssemblyHashAlgorithm) name.HashAlgorithm,
+                        #pragma warning restore SYSLIB0037
                     } ;
                 }
                 else
